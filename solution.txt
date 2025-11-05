@@ -1,0 +1,7 @@
+{
+    "Caliza.2025": "9d09f334e2b7dcb8f1eff0fc614ca3b6e8f6175e3a44391e0ab9b3e8e769a175",
+    "Indus12345": "91bd4b5b8e300532bf2cec4beb102863c5d927706364027c4cdff0e7644cd81b",
+    "Incasa54321": "efa73b6af93ccd76f78ff96ab3d382ca19d71b0725a45c2042fb62be2bb1ba0e",
+    "Monterrey.vg": "cb8ed8d55c5b84da7f5196bddfaf032f94ac372cee7b56096eca1a8912f25f6c",
+    "GTroy_44": "4d527fff754626b18c629f0cf7f90b2ca09582d8c9b8ea96336a0b12c0cee8b3"
+}
